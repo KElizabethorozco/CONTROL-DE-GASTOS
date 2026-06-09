@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Gastos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💰 Control de Gastos</h1>
+
+        <div class="saldo-box">
+
+            <h2>Resumen Financiero</h2>
+
+            <div class="saldo-input">
+
+                <input type="number" id="saldoInicial" placeholder="Ingrese saldo inicial">
+
+                <button onclick="guardarSaldo()">
+                    Guardar Saldo
+                </button>
+
+            </div>
+
+            <div class="resumen">
+
+                <div class="card">
+                    <span>💵 Saldo Inicial</span>
+                    <h3>$<span id="mostrarSaldo">0.00</span></h3>
+                </div>
+
+                <div class="card">
+                    <span>🛒 Gastado</span>
+                    <h3>$<span id="gastado">0.00</span></h3>
+                </div>
+
+                <div class="card">
+                    <span>✅ Restante</span>
+                    <h3>$<span id="restante">0.00</span></h3>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="formulario">
+
+            <input type="text" id="producto" placeholder="Nombre del producto">
+
+            <input type="number" id="cantidad" placeholder="Cantidad">
+
+            <input type="number" id="precio" placeholder="Precio unitario">
+
+            <button onclick="agregarProducto()">
+                ➕ Agregar
+            </button>
+
+        </div>
+
+        <div class="tabla-contenedor">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Precio</th>
+                        <th>Subtotal</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaProductos"></tbody>
+
+            </table>
+
+        </div>
+
+        <button class="btn-borrar" onclick="borrarTodo()">
+            🗑 Eliminar Todo
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
